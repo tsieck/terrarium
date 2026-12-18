@@ -1,0 +1,6 @@
+* text=auto
+*.icns binary
+*.png binary
+*.pdf binary
+*.wav binary
+Resources/Scene.html linguist-generated=true

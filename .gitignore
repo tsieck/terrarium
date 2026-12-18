@@ -1,0 +1,14 @@
+.DS_Store
+._*
+.env
+.env.*
+*.app/
+*.dSYM/
+*.zip
+*.mp4
+.module-cache/
+node_modules/
+/build/
+/checks/
+/captures/
+/*.png
